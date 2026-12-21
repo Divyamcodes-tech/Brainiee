@@ -1,12 +1,443 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>BRAINIEE | Your thought journal</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>BRAINIEE | Your Thought Journal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-<header><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#home"><span class="logo">✦</span> BRAINIEE</a><div class="links"><a href="#about">About</a><a href="#how">How it works</a><a href="#write">Start writing</a><a href="#memories">View past memories</a></div><a class="btn small" href="#profile">Profile</a></nav></header>
-<main id="home"><section class="hero wrap"><div><span class="eyebrow">✦ YOUR PERSONAL JOURNAL</span><h1>A little space for<br><em>your thoughts.</em></h1><p>Write about your day, reflect on your feelings, and build a collection of memories that grows with you.</p><div class="actions"><a class="btn" href="#write">Start writing →</a><a class="outline" href="#memories">Explore memories</a></div></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="journal"><span>✦</span><strong>My journal</strong><i></i><i></i><i></i></div><div class="float">♡ &nbsp; Reflect &amp; grow</div></div></section>
-<section class="wrap section" id="about"><span class="eyebrow">ABOUT BRAINIEE</span><h2>Your story, in your own words.</h2><p class="muted">BRAINIEE is a calm space to capture daily thoughts, revisit meaningful moments and notice patterns in your mood.</p></section>
-<section class="wrap section" id="how"><span class="eyebrow">HOW IT WORKS</span><h2>Three simple steps</h2><div class="cards"><article><b>01</b><h3>Set up your profile</h3><p>Choose a name and optional details for your journal.</p></article><article><b>02</b><h3>Write &amp; check in</h3><p>Describe your day and select the mood that fits best.</p></article><article><b>03</b><h3>Reflect on patterns</h3><p>Revisit entries and compare moods over time.</p></article></div></section>
-<section class="wrap section" id="profile"><span class="eyebrow">YOUR PROFILE</span><h2>Welcome to BRAINIEE</h2><p class="muted">Profile form preview. Personal details are optional except your display name.</p><form class="panel" action="#write"><div class="fields"><label>Display name<input name="display-name" placeholder="Your name" required></label><label>Age (optional)<input name="age" type="number" min="1" max="120" placeholder="Your age"></label><label>Gender (optional)<select name="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Other</option></select></label><label>General interests (optional)<input name="interests" placeholder="e.g. music, reading"></label></div><button class="btn" type="submit">Continue to journal →</button><p class="note">Demo only: this form does not create an account or save your details.</p></form></section>
-<section class="wrap section" id="write"><span class="eyebrow">DAILY CHECK-IN</span><h2>What’s on your mind?</h2><form class="panel" action="#memories"><label>Entry title<input name="title" placeholder="Give today a title" required></label><label>Today’s date<input type="date" name="date" required></label><fieldset><legend>How are you feeling?</legend><div class="moods"><label><input type="radio" name="mood" value="happy" required> 😊 Happy</label><label><input type="radio" name="mood" value="calm"> 😌 Calm</label><label><input type="radio" name="mood" value="neutral"> 😐 Neutral</label><label><input type="radio" name="mood" value="sad"> 😔 Sad</label><label><input type="radio" name="mood" value="anxious"> 😟 Anxious</label></div></fieldset><label>Your thoughts<textarea name="thoughts" rows="6" placeholder="Today, I felt..." required></textarea></label><button class="btn" type="submit">Preview memories →</button><p class="note">Static demo: entries are not saved or tracked. No personal data is submitted to a server.</p></form></section>
-<section class="wrap section" id="memories"><span class="eyebrow">MEMORY LIBRARY</span><h2>Past memories</h2><p class="muted">Sample entries to show how your journal could look.</p><div class="cards"><article><span class="tag">😊 Happy</span><h3>A peaceful morning</h3><p>Sample · Day 1</p><p>I took a walk and enjoyed the quiet.</p></article><article><span class="tag">😟 Anxious</span><h3>A busy afternoon</h3><p>Sample · Day 2</p><p>Today felt overwhelming, so I took a break.</p></article><article><span class="tag">😌 Calm</span><h3>Time to slow down</h3><p>Sample · Day 3</p><p>Listening to music helped me relax.</p></article></div></section>
-<section class="wrap section" id="insights"><span class="eyebrow">MOOD INSIGHTS</span><h2>Mood over time</h2><p class="muted">Illustrative mood trend based on the three sample days, not live data. Higher scores represent more positive self-reported moods, not a clinical assessment.</p><div class="panel chart"><div class="barrow"><span>Day 1 · Happy</span><div class="track"><div style="width:80%"></div></div><span>4/5</span></div><div class="barrow"><span>Day 2 · Anxious</span><div class="track"><div style="width:40%"></div></div><span>2/5</span></div><div class="barrow"><span>Day 3 · Calm</span><div class="track"><div style="width:60%"></div></div><span>3/5</span></div></div></section></main>
-<footer><div class="wrap"><strong>✦ BRAINIEE</strong><p>A space to reflect, one day at a time.</p><a href="#home">Back to top ↑</a></div></footer></body></html>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="nav wrap">
+
+            <a class="brand" href="#home">
+                <span class="logo">✦</span> BRAINIEE
+            </a>
+
+            <div class="links">
+                <a href="#about">About</a>
+                <a href="#how">How it works</a>
+                <a href="#write">Start writing</a>
+                <a href="#memories">View past memories</a>
+                <a href="#insights">Mood insights</a>
+            </div>
+
+            <a class="btn small" href="#profile">Profile</a>
+
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero wrap">
+
+            <div>
+                <span class="eyebrow">
+                    ✦ YOUR PERSONAL JOURNAL
+                </span>
+
+                <h1>
+                    A little space for<br>
+                    <em>your thoughts.</em>
+                </h1>
+
+                <p>
+                    Write about your day, reflect on your feelings,
+                    and build a collection of memories that grows
+                    with you.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="#write">
+                        Start writing →
+                    </a>
+
+                    <a class="outline" href="#memories">
+                        Explore memories
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="orbit"></div>
+
+                <div class="journal">
+                    <span>✦</span>
+                    <strong>My journal</strong>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </div>
+
+                <div class="float">
+                    ♡ &nbsp; Reflect & grow
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section class="wrap section" id="about">
+
+            <span class="eyebrow">ABOUT BRAINIEE</span>
+
+            <h2>Your story, in your own words.</h2>
+
+            <p class="muted">
+                BRAINIEE is a calm space to capture daily thoughts,
+                revisit meaningful moments and notice patterns
+                in your mood.
+            </p>
+
+        </section>
+
+        <!-- HOW IT WORKS -->
+
+        <section class="wrap section" id="how">
+
+            <span class="eyebrow">HOW IT WORKS</span>
+
+            <h2>Three simple steps</h2>
+
+            <div class="cards">
+
+                <article>
+                    <b>01</b>
+                    <h3>Set up your profile</h3>
+                    <p>
+                        Choose a name and optional details
+                        for your journal.
+                    </p>
+                </article>
+
+                <article>
+                    <b>02</b>
+                    <h3>Write & check in</h3>
+                    <p>
+                        Describe your day and select the mood
+                        that fits best.
+                    </p>
+                </article>
+
+                <article>
+                    <b>03</b>
+                    <h3>Reflect on patterns</h3>
+                    <p>
+                        Revisit entries and compare moods
+                        over time.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROFILE SECTION -->
+
+        <section class="wrap section" id="profile">
+
+            <span class="eyebrow">YOUR PROFILE</span>
+
+            <h2>Welcome to BRAINIEE</h2>
+
+            <p class="muted">
+                Personal details are optional except your
+                display name.
+            </p>
+
+            <div class="panel">
+
+                <div class="fields">
+
+                    <label>
+                        Display name
+                        <input type="text"
+                               name="display-name"
+                               placeholder="Your name"
+                               required>
+                    </label>
+
+                    <label>
+                        Age (optional)
+                        <input type="number"
+                               name="age"
+                               min="1"
+                               max="120"
+                               placeholder="Your age">
+                    </label>
+
+                    <label>
+                        Gender (optional)
+
+                        <select name="gender">
+                            <option value="">
+                                Prefer not to say
+                            </option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Non-binary</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        General interests (optional)
+
+                        <input type="text"
+                               name="interests"
+                               placeholder="Music, reading, etc.">
+                    </label>
+
+                </div>
+
+                <a class="btn" href="#write">
+                    Continue to journal →
+                </a>
+
+                <p class="note">
+                    Demo only: this form does not create
+                    an account or save your details.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- DAILY JOURNAL -->
+
+        <section class="wrap section" id="write">
+
+            <span class="eyebrow">DAILY CHECK-IN</span>
+
+            <h2>What’s on your mind?</h2>
+
+            <div class="panel">
+
+                <label>
+                    Entry title
+
+                    <input type="text"
+                           name="title"
+                           placeholder="Give today a title"
+                           required>
+                </label>
+
+                <label>
+                    Today's date
+
+                    <input type="date"
+                           name="date"
+                           required>
+                </label>
+
+                <!-- MOOD SELECTION -->
+
+                <fieldset>
+
+                    <legend>How are you feeling?</legend>
+
+                    <div class="moods">
+
+                        <label>
+                            <input type="radio"
+                                   name="mood"
+                                   value="happy">
+                            😊 Happy
+                        </label>
+
+                        <label>
+                            <input type="radio"
+                                   name="mood"
+                                   value="calm">
+                            😌 Calm
+                        </label>
+
+                        <label>
+                            <input type="radio"
+                                   name="mood"
+                                   value="neutral">
+                            😐 Neutral
+                        </label>
+
+                        <label>
+                            <input type="radio"
+                                   name="mood"
+                                   value="sad">
+                            😔 Sad
+                        </label>
+
+                        <label>
+                            <input type="radio"
+                                   name="mood"
+                                   value="anxious">
+                            😟 Anxious
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <label>
+                    Your thoughts
+
+                    <textarea name="thoughts"
+                              rows="6"
+                              placeholder="Today, I felt..."
+                              required></textarea>
+                </label>
+
+                <a class="btn" href="#memories">
+                    View sample memories →
+                </a>
+
+                <p class="note">
+                    Static demo: entries are not saved
+                    or tracked automatically.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PAST MEMORIES -->
+
+        <section class="wrap section" id="memory">
+
+            <span class="eyebrow">MEMORY LIBRARY</span>
+
+            <h2>Past memories</h2>
+
+            <p class="muted">
+                Sample entries to show how your journal could look.
+            </p>
+
+            <div class="cards">
+
+                <article>
+                    <span class="tag">😊 Happy</span>
+
+                    <h3>A peaceful morning</h3>
+
+                    <p>Sample · Day 1</p>
+
+                    <p>
+                        I took a walk and enjoyed the quiet.
+                    </p>
+                </article>
+
+                <article>
+                    <span class="tag">😟 Anxious</span>
+
+                    <h3>A busy afternoon</h3>
+
+                    <p>Sample · Day 2</p>
+
+                    <p>
+                        Today felt overwhelming,
+                        so I took a break.
+                    </p>
+                </article>
+
+                <article>
+                    <span class="tag">😌 Calm</span>
+
+                    <h3>Time to slow down</h3>
+
+                    <p>Sample · Day 3</p>
+
+                    <p>
+                        Listening to music helped me relax.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- MOOD TRACKER -->
+
+        <section class="wrap section" id="insights">
+
+            <span class="eyebrow">MOOD INSIGHTS</span>
+
+            <h2>Mood over time</h2>
+
+            <p class="muted">
+                Sample mood trends based on three example days.
+                Higher scores represent more positive moods.
+            </p>
+
+            <div class="panel chart">
+
+                <div class="barrow">
+
+                    <span>Day 1 · Happy</span>
+
+                    <div class="track">
+                        <div style="width: 80%;"></div>
+                    </div>
+
+                    <span>4/5</span>
+
+                </div>
+
+                <div class="barrow">
+
+                    <span>Day 2 · Anxious</span>
+
+                    <div class="track">
+                        <div style="width: 40%;"></div>
+                    </div>
+
+                    <span>2/5</span>
+
+                </div>
+
+                <div class="barrow">
+
+                    <span>Day 3 · Calm</span>
+
+                    <div class="track">
+                        <div style="width: 60%;"></div>
+                    </div>
+
+                    <span>3/5</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="wrap">
+
+            <strong>✦ BRAINIEE</strong>
+
+            <p>
+                A space to reflect, one day at a time.
+            </p>
+
+            <a href="#home">Back to top ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
